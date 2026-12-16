@@ -1,0 +1,16 @@
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\bin\Debug\net10.0\Ejercicio08_CazaDeErrores.exe
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\bin\Debug\net10.0\Ejercicio08_CazaDeErrores.deps.json
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\bin\Debug\net10.0\Ejercicio08_CazaDeErrores.runtimeconfig.json
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\bin\Debug\net10.0\Ejercicio08_CazaDeErrores.runtimeconfig.dev.json
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\bin\Debug\net10.0\Ejercicio08_CazaDeErrores.dll
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\bin\Debug\net10.0\Ejercicio08_CazaDeErrores.pdb
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\obj\Debug\net10.0\Ejercicio08_CazaDeErrores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\obj\Debug\net10.0\Ejercicio08_CazaDeErrores.AssemblyInfoInputs.cache
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\obj\Debug\net10.0\Ejercicio08_CazaDeErrores.AssemblyInfo.cs
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\obj\Debug\net10.0\Ejercicio08_CazaDeErrores.csproj.CoreCompileInputs.cache
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\obj\Debug\net10.0\Ejercicio08_CazaDeErrores.dll
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\obj\Debug\net10.0\refint\Ejercicio08_CazaDeErrores.dll
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\obj\Debug\net10.0\Ejercicio08_CazaDeErrores.pdb
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\obj\Debug\net10.0\Ejercicio08_CazaDeErrores.genruntimeconfig.cache
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\obj\Debug\net10.0\ref\Ejercicio08_CazaDeErrores.dll
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio08_CazaDeErrores\obj\Debug\net10.0\Ejercici.9D2E3A39.Up2Date
