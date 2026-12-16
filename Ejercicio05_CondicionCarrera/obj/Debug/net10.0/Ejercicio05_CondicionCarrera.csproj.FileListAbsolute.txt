@@ -1,0 +1,16 @@
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\bin\Debug\net10.0\Ejercicio05_CondicionCarrera.exe
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\bin\Debug\net10.0\Ejercicio05_CondicionCarrera.deps.json
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\bin\Debug\net10.0\Ejercicio05_CondicionCarrera.runtimeconfig.json
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\bin\Debug\net10.0\Ejercicio05_CondicionCarrera.runtimeconfig.dev.json
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\bin\Debug\net10.0\Ejercicio05_CondicionCarrera.dll
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\bin\Debug\net10.0\Ejercicio05_CondicionCarrera.pdb
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\obj\Debug\net10.0\Ejercicio05_CondicionCarrera.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\obj\Debug\net10.0\Ejercicio05_CondicionCarrera.AssemblyInfoInputs.cache
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\obj\Debug\net10.0\Ejercicio05_CondicionCarrera.AssemblyInfo.cs
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\obj\Debug\net10.0\Ejercicio05_CondicionCarrera.csproj.CoreCompileInputs.cache
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\obj\Debug\net10.0\Ejercicio05_CondicionCarrera.dll
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\obj\Debug\net10.0\refint\Ejercicio05_CondicionCarrera.dll
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\obj\Debug\net10.0\Ejercicio05_CondicionCarrera.pdb
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\obj\Debug\net10.0\Ejercicio05_CondicionCarrera.genruntimeconfig.cache
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\obj\Debug\net10.0\ref\Ejercicio05_CondicionCarrera.dll
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio05_CondicionCarrera\obj\Debug\net10.0\Ejercici.BA3FA0C2.Up2Date
