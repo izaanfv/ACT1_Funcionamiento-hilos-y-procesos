@@ -1,0 +1,16 @@
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\bin\Debug\net10.0\Ejercicio06_CuentaBancaria.exe
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\bin\Debug\net10.0\Ejercicio06_CuentaBancaria.deps.json
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\bin\Debug\net10.0\Ejercicio06_CuentaBancaria.runtimeconfig.json
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\bin\Debug\net10.0\Ejercicio06_CuentaBancaria.runtimeconfig.dev.json
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\bin\Debug\net10.0\Ejercicio06_CuentaBancaria.dll
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\bin\Debug\net10.0\Ejercicio06_CuentaBancaria.pdb
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\obj\Debug\net10.0\Ejercicio06_CuentaBancaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\obj\Debug\net10.0\Ejercicio06_CuentaBancaria.AssemblyInfoInputs.cache
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\obj\Debug\net10.0\Ejercicio06_CuentaBancaria.AssemblyInfo.cs
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\obj\Debug\net10.0\Ejercicio06_CuentaBancaria.csproj.CoreCompileInputs.cache
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\obj\Debug\net10.0\Ejercicio06_CuentaBancaria.dll
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\obj\Debug\net10.0\refint\Ejercicio06_CuentaBancaria.dll
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\obj\Debug\net10.0\Ejercicio06_CuentaBancaria.pdb
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\obj\Debug\net10.0\Ejercicio06_CuentaBancaria.genruntimeconfig.cache
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\obj\Debug\net10.0\ref\Ejercicio06_CuentaBancaria.dll
+C:\Users\izanmrivas83\DAM2\ex 1 -9\ACT01_Ejercicios_Hilos_CSharp\Ejercicio06_CuentaBancaria\obj\Debug\net10.0\Ejercici.C8BCA958.Up2Date
